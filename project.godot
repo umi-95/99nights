@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Umar's game"
-run/main_scene="res://scenes/lobby/lobby.tscn"
+run/main_scene="res://scenes/lobby/network_menu.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 LobbyManager="*res://scripts/lobby_manager.gd"
 GameMatchManager="*res://scripts/game_match_manager.gd"
+ForestSession="*res://scripts/forest_session.gd"
 
 [display]
 
